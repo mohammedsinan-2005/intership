@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Confirmed - FASHION STORE</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="./index.css">
+    <style>
+        #success-section {
+            min-height: 70vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #088178 0%, #056b52 100%);
+            padding: 40px 20px;
+        }
+
+        .success-container {
+            text-align: center;
+            background: white;
+            padding: 60px 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            max-width: 600px;
+        }
+
+        .success-icon {
+            font-size: 80px;
+            color: #088178;
+            margin-bottom: 20px;
+            animation: bounce 0.6s ease;
+        }
+
+        @keyframes bounce {
+            0% { transform: scale(0); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+
+        .success-container h1 {
+            color: #088178;
+            margin-bottom: 15px;
+            font-size: 32px;
+        }
+
+        .success-container p {
+            color: #666;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+
+        .order-id {
+            background-color: #f0f8f6;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+            font-weight: bold;
+            color: #088178;
+        }
+
+        .order-details {
+            text-align: left;
+            margin: 30px 0;
+            padding: 20px;
+            background-color: #f9f9f9;
+            border-radius: 5px;
+        }
+
+        .order-details h3 {
+            color: #088178;
+            margin-bottom: 15px;
+        }
+
+        .detail-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .detail-row:last-child {
+            border-bottom: none;
+        }
+
+        .action-buttons {
+            display: flex;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .btn {
+            flex: 1;
+            padding: 12px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .btn-primary {
+            background-color: #088178;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: #066654;
+        }
+
+        .btn-secondary {
+            background-color: #f0f0f0;
+            color: #088178;
+            border: 2px solid #088178;
+        }
+
+        .btn-secondary:hover {
+            background-color: #e8e8e8;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <section id="header">
+        <a href="./home.html"><img src="./logo2-removebg-preview.png" alt="Logo" height="80px"></a>
+        <div>
+            <ul type="none" id="navbar">
+                <a href="./home.html"><li>Home</li></a>
+                <a href="./shop.html"><li>Shop</li></a>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Success Section -->
+    <section id="success-section">
+        <div class="success-container">
+            <div class="success-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h1>Order Confirmed!</h1>
+            <p>Thank you for your purchase. Your order has been successfully placed.</p>
+            
+            <div class="order-id">
+                Order ID: <span id="orderId">FS20240001</span>
+            </div>
+
+            <p style="color: #888; font-size: 14px;">
+                A confirmation email has been sent to your registered email address.
+            </p>
+
+            <div class="order-details">
+                <h3>Expected Delivery</h3>
+                <div class="detail-row">
+                    <span>Estimated Date:</span>
+                    <strong id="deliveryDate">Jan 15, 2024</strong>
+                </div>
+                <div class="detail-row">
+                    <span>Tracking Number:</span>
+                    <strong id="trackingNo">COMING SOON</strong>
+                </div>
+            </div>
+
+            <div class="action-buttons">
+                <a href="./home.html" style="text-decoration: none;"><button class="btn btn-primary">Continue Shopping</button></a>
+                <a href="./cart.html" style="text-decoration: none;"><button class="btn btn-secondary">View Cart</button></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer section-p1">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <p><strong>Phone:</strong> +91 98765 43210</p>
+            </div>
+            <div class="footer-col">
+                <h4>About</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Delivery Information</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© 2025 FASHION STORE. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        
+            
+        document.addEventListener('DOMContentLoaded', function() {
+            // Get order ID from URL
+            const urlParams = new URLSearchParams(window.location.search);
+            const orderId = urlParams.get('orderId');
+            
+            // Get order details from localStorage
+            const orderDetails = JSON.parse(localStorage.getItem('lastOrder'));
+            
+            if (orderId) {
+                document.getElementById('orderId').textContent = orderId;
+            } else if (orderDetails) {
+                document.getElementById('orderId').textContent = orderDetails.orderId;
+            }
+
+            // Calculate expected delivery date (add 5 days for standard shipping)
+            const today = new Date();
+            const deliveryDate = new Date(today.getTime() + 5 * 24 * 60 * 60 * 1000);
+            document.getElementById('deliveryDate').textContent = deliveryDate.toLocaleDateString('en-IN', {
+                year: 'numeric',
+                month: 'short',
+                day: 'numeric'
+            });
+
+            // Generate tracking number
+            document.getElementById('trackingNo').textContent = 'TRK' + Date.now();
+
+            // Clear cart and order data
+            localStorage.removeItem('cart');
+            localStorage.removeItem('orderPlaced');
+        });
+    
+    </script>
+</body>
+</html>

@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FASHION STORE - Premium Men's Fashion</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="./index.css">
+    <link rel="stylesheet" href="./home-professional.css">
+    <style>
+        .product {
+            display: none;
+        }
+
+        #searchInput {
+            width: 260px;
+            padding: 12px 16px;
+            font-size: 15px;
+            border-radius: 25px;
+            border: 1px solid #ddd;
+            outline: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+        }
+
+        /* Hover effect */
+        #searchInput:hover {
+            border-color: #999;
+        }
+
+        /* Focus effect */
+        #searchInput:focus {
+            border-color: #ff6f61;
+            box-shadow: 0 6px 14px rgba(255, 111, 97, 0.3);
+        }
+
+        /* Placeholder style */
+        #searchInput::placeholder {
+            color: #aaa;
+            font-style: inherit;
+            text-align: center;
+
+        }
+
+        .search-box:hover i {
+            color: #ff6f61;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header/Navigation -->
+    <header id="header" class="header-fixed">
+        <div class="header-top">
+            <div class="container">
+                <div class="header-top-content">
+                    <div class="header-top-left">
+                        <span><i class="fas fa-phone"></i> +91 98765 43210</span>
+                        <span><i class="fas fa-envelope"></i> info@fashionstore.com</span>
+                    </div>
+                    <div class="header-top-right">
+                        <a href="#">Track Order</a>
+                        <a href="#">Help & Support</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <nav class="header-main">
+            <div class="container">
+                <div class="navbar-wrapper">
+                    <div class="logo">
+                        <a href="./home.html">
+                            <img src="./logo2-removebg-preview.png" alt="Fashion Store Logo" height="70">
+                        </a>
+                    </div>
+
+                    <!-- <div class="search-bar">
+                        <input type="text" id="searchInput" placeholder="Search products..." autocomplete="off">
+                        <button class="search-btn"><i class="fas fa-search"></i></button>
+                        <div id="searchResults" class="search-results"></div>
+                    </div> -->
+                    <input type="text" id="searchInput" placeholder="Search products..." autocomplete="off" size="40px">
+
+                    <div id="productlist">
+                        <div class="product"><a href="./shirt for men.html">Shirt For Men</a></div>
+                        <div class="product"><a href="./t shirt.html">T-shirt for men</a></div>
+                        <div class="product"><a href="./jeans.html">Jeans For Men</a></div>
+                        <div class="product"><a href="./formalpants.html">Mens Formal Pants</a></div>
+                        <div class="product"><a href="./Track Pants.html">Track Pants For Mens</a></div>
+                        <div class="product"><a href="./Jackets.html">Jackets For Mens</a></div>
+
+                    </div>
+                    <div class="nav-menu">
+                        <ul class="nav-list">
+                            <li><a href="./home.html" class="active">Home</a></li>
+                            <li><a href="./shop.html">Shop</a></li>
+                            <li class="dropdown">
+                                <a href="#">Categories</a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="./shirt for men.html">Shirts</a></li>
+                                    <li><a href="./t shirt.html">T-Shirts</a></li>
+                                    <li><a href="./jeans.html">Jeans</a></li>
+                                    <li><a href="./formalpants.html">Formal Pants</a></li>
+                                    <li><a href="./Track Pants.html">Track Pants</a></li>
+                                    <li><a href="./Jackets.html">Jackets</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="./blog.html">Blog</a></li>
+                            <li><a href="./aboutus.html">About</a></li>
+                            <li><a href="./contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="header-icons">
+                        <a href="./cart1.html" class="cart-icon">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="cart-badge" id="cartBadge">0</span>
+                        </a>
+                        <a href="#" class="wishlist-icon">
+                            <i class="fas fa-heart"></i>
+                            <span class="wishlist-badge">0</span>
+                        </a>
+                        <a href="#" class="user-icon">
+                            <i class="fas fa-user"></i>
+                        </a>
+                    </div>
+
+                    <div class="mobile-menu-toggle">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section with Slider -->
+    <section class="hero-slider">
+        <div class="slider-container">
+            <div class="slide active" style="background-image: url('./back25.jpg');">
+                <div class="slide-content">
+                    <h1>Elevate Your Style</h1>
+                    <p>Discover Premium Men's Fashion for Every Occasion</p>
+                    <a href="./shop.html" class="btn btn-primary">Explore Collection</a>
+                </div>
+            </div>
+            <div class="slide" style="background-image: url('./back26.jpg');">
+                <div class="slide-content">
+                    <h1>Crafted with Excellence</h1>
+                    <p>Authentic Quality, Timeless Design, Unmatched Comfort</p>
+                    <a href="./shop.html" class="btn btn-primary">Shop Premium</a>
+                </div>
+            </div>
+            <div class="slide" style="background-image: url('./back28.jpg');">
+                <div class="slide-content">
+                    <h1>Exclusive Savings</h1>
+                    <p>Limited-Time Offers: Up to 60% Off on Selected Items</p>
+                    <a href="./shop.html" class="btn btn-primary">View Deals</a>
+                </div>
+            </div>
+
+            <button class="slider-nav prev"><i class="fas fa-chevron-left"></i></button>
+            <button class="slider-nav next"><i class="fas fa-chevron-right"></i></button>
+
+            <div class="slider-dots">
+                <span class="dot active" data-slide="0"></span>
+                <span class="dot" data-slide="1"></span>
+                <span class="dot" data-slide="2"></span>
+            </div>
+        </div>
+    </section>
+    <div class="promo-banner">
+        <div class="promo-item">
+            <i class="fas fa-shipping-fast"></i>
+            <h3>Free Shipping</h3>
+            <p>On orders above ₹999</p>
+        </div>
+        <div class="promo-item">
+            <i class="fas fa-shield-alt"></i>
+            <h3>Secure Payment</h3>
+            <p>100% Secure Transactions</p>
+        </div>
+        <div class="promo-item">
+            <i class="fas fa-sync-alt"></i>
+            <h3>Easy Returns</h3>
+            <p>30-day return policy</p>
+        </div>
+        <div class="promo-item">
+            <i class="fas fa-headset"></i>
+            <h3>24/7 Support</h3>
+            <p>Dedicated customer care</p>
+        </div>
+    </div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section class="featured-categories">
+        <div class="container">
+            <h2 class="section-title">Shop by Category</h2>
+            <p class="section-subtitle">Find exactly what you're looking for</p>
+
+            <div class="categories-grid">
+                <div class="category-card" onclick="window.location.href='./shirt for men.html'">
+                    <div class="category-image">
+                        <img src="./img12.png" alt="Formal Shirts">
+                    </div>
+                    <h3>Formal Shirts</h3>
+                    <p>Premium Quality</p>
+                </div>
+
+                <div class="category-card" onclick="window.location.href='./t shirt.html'">
+                    <div class="category-image">
+                        <img src="./dress1-removebg-preview.png" alt="T-Shirts">
+                    </div>
+                    <h3>T-Shirts</h3>
+                    <p>Casual & Trendy</p>
+                </div>
+
+                <div class="category-card" onclick="window.location.href='./jeans.html'">
+                    <div class="category-image">
+                        <img src="./img16.png" alt="Jeans">
+                    </div>
+                    <h3>Jeans</h3>
+                    <p>Comfort Fit</p>
+                </div>
+
+                <div class="category-card" onclick="window.location.href='./formalpants.html'">
+                    <div class="category-image">
+                        <img src="./img20.png" alt="Formal Pants">
+                    </div>
+                    <h3>Formal Pants</h3>
+                    <p>Professional Look</p>
+                </div>
+
+                <div class="category-card" onclick="window.location.href='./Track Pants.html'">
+                    <div class="category-image">
+                        <img src="./img25.png" alt="Track Pants">
+                    </div>
+                    <h3>Track Pants</h3>
+                    <p>Active Wear</p>
+                </div>
+
+                <div class="category-card" onclick="window.location.href='./Jackets.html'">
+                    <div class="category-image">
+                        <img src="./img30.png" alt="Jackets">
+                    </div>
+                    <h3>Jackets</h3>
+                    <p>Stylish & Warm</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Best Sellers Section -->
+    <section class="best-sellers">
+        <div class="container">
+            <h2 class="section-title">Best Sellers</h2>
+            <p class="section-subtitle">Our most loved products</p>
+
+            <div class="products-grid" id="bestSellersGrid">
+                <!-- Products will be populated dynamically -->
+            </div>
+
+            <div class="view-all">
+                <a href="./shop.html" class="btn btn-outline">View All Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Arrivals Section -->
+    <section class="new-arrivals">
+        <div class="container">
+            <h2 class="section-title">New Arrivals</h2>
+            <p class="section-subtitle">Latest additions to our collection</p>
+
+            <div class="products-grid" id="newArrivalsGrid">
+                <!-- Products will be populated dynamically -->
+            </div>
+
+            <div class="view-all">
+                <a href="./shop.html" class="btn btn-outline">Explore More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offers Section -->
+    <section class="special-offers">
+        <div class="container">
+            <div class="offers-row">
+                <div class="offer-card offer-card-1">
+                    <div class="offer-content">
+                        <span class="offer-label">Limited Time</span>
+                        <h3>Summer Collection</h3>
+                        <p class="offer-discount">Up to 50% OFF</p>
+                        <a href="./shop.html" class="btn btn-light">Shop Now</a>
+                    </div>
+                </div>
+
+                <div class="offer-card offer-card-2">
+                    <div class="offer-content">
+                        <span class="offer-label">Exclusive</span>
+                        <h3>New Trending Styles</h3>
+                        <p class="offer-discount">From ₹599</p>
+                        <a href="./shop.html" class="btn btn-light">Discover</a>
+                    </div>
+                </div>
+
+                <div class="offer-card offer-card-3">
+                    <div class="offer-content">
+                        <span class="offer-label">Best Deal</span>
+                        <h3>Premium Jackets</h3>
+                        <p class="offer-discount">Starting at ₹1299</p>
+                        <a href="./Jackets.html" class="btn btn-light">View</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog-section">
+        <div class="container">
+            <h2 class="section-title">Latest from Our Blog</h2>
+            <p class="section-subtitle">Fashion tips and styling guides</p>
+
+            <div class="blog-grid">
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="./img44.jpg" alt="Blog Post">
+                        <span class="blog-date">Oct 15, 2025</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3><a href="./blog.html">How to Style a Formal Shirt</a></h3>
+                        <p>Master the art of styling formal shirts for any occasion with our expert tips.</p>
+                        <a href="./blog.html" class="read-more">Read More →</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="./img45.jpg" alt="Blog Post">
+                        <span class="blog-date">Oct 12, 2025</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3><a href="./blog.html">Casual Friday Outfit Ideas</a></h3>
+                        <p>Discover the perfect blend of comfort and style for your casual Friday looks.</p>
+                        <a href="./blog.html" class="read-more">Read More →</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="./img50.png" alt="Blog Post">
+                        <span class="blog-date">Oct 10, 2025</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3><a href="./blog.html">Seasonal Fashion Trends</a></h3>
+                        <p>Stay updated with the latest seasonal fashion trends and must-have pieces.</p>
+                        <a href="./blog.html" class="read-more">Read More →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Subscribe to Our Newsletter</h2>
+                <p>Get exclusive offers, new arrivals, and fashion tips delivered to your inbox</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+                <p class="newsletter-note">We respect your privacy. Unsubscribe anytime.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-wrapper">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <img src="./logo2-removebg-preview.png" alt="Fashion Store" height="80">
+                    </div>
+                    <h4>About Fashion Store</h4>
+                    <p>Your ultimate destination for premium men's fashion. We offer quality clothing, excellent
+                        customer service, and competitive prices.</p>
+                    <div class="social-links">
+                        <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="./shop.html">Shop All Products</a></li>
+                        <li><a href="./aboutus.html">About Us</a></li>
+                        <li><a href="./blog.html">Blog</a></li>
+                        <li><a href="./contact.html">Contact Us</a></li>
+                        <li><a href="#">FAQs</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Delivery Information</a></li>
+                        <li><a href="#">Returns & Exchanges</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Track Order</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> Thrissur, Kerala, India</li>
+                        <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+                        <li><i class="fas fa-envelope"></i> info@fashionstore.com</li>
+                        <li><i class="fas fa-clock"></i> Mon - Sat: 10:00 AM - 6:00 PM</li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Download Our App</h4>
+                    <p>Shop on the go with our mobile app</p>
+                    <div class="app-download">
+                        <a href="#" class="app-btn">
+                            <i class="fab fa-apple"></i>
+                            <span>App Store</span>
+                        </a>
+                        <a href="#" class="app-btn">
+                            <i class="fab fa-google-play"></i>
+                            <span>Google Play</span>
+                        </a>
+                    </div>
+                    <h4 style="margin-top: 20px;">Payment Methods</h4>
+                    <img src="./payment-removebg-preview.png" alt="Payment Methods" height="40">
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 FASHION STORE. All Rights Reserved.</p>
+                <p>Designed with <i class="fas fa-heart"></i> by Sinan</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <!-- Scripts -->
+    <script src="cart-manager.js"></script>
+    <script src="./home-professional.js"></script>
+    <script>
+        let input = document.querySelector("#searchInput");
+        let products = document.querySelectorAll(".product");
+
+        input.addEventListener("keyup", function () {
+            const filter = input.value.toLowerCase().trim();
+
+            products.forEach((product) => {
+                const text = product.textContent.toLowerCase();
+
+                if (filter !== "" && text.includes(filter)) {
+                    product.style.display = "block";
+                } else {
+                    product.style.display = "none";
+                }
+            })
+        })
+    </script>
+</body>
+
+</html>

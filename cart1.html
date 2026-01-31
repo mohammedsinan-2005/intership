@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - FASHION STORE</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="./index.css">
+    <link rel="stylesheet" href="./cart-styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <section id="header">
+        <a href="./home.html"><img src="./logo2-removebg-preview.png" alt="Logo" height="80px"></a>
+        <div>
+            <ul type="none" id="navbar">
+                <a href="./home.html"><li>Home</li></a>
+                <a href="./shop.html"><li>Shop</li></a>
+                <a href="./cart1.html"><li><i class="fa-solid fa-cart-shopping"></i></li></a>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Cart Header -->
+    <section id="cartheader">
+        <h2>Your Shopping Cart</h2>
+        <p>Review and manage your items before checkout</p>
+    </section>
+
+    <!-- Main Cart Section -->
+    <section id="cart-container" class="section-p1">
+        <div class="cart-content">
+            <!-- Cart Items -->
+            <div class="cart-items-wrapper">
+                <div class="cart-header">
+                    <h3>Order Summary</h3>
+                    <p id="itemCount">0 items</p>
+                </div>
+
+                <table id="cartTable" class="cart-table">
+                    <thead>
+                        <tr>
+                            <th>Product</th>
+                            <th>Price</th>
+                            <th>Quantity</th>
+                            <th>Total</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="cartItems">
+                        <!-- Items will be inserted here -->
+                    </tbody>
+                </table>
+
+                <div id="emptyCart" class="empty-cart" style="display: none;">
+                    <div class="empty-cart-content">
+                        <i class="fas fa-shopping-cart"></i>
+                        <h3>Your cart is empty</h3>
+                        <p>Looks like you haven't added any items yet.</p>
+                        <a href="./shop.html" class="btn-continue">Continue Shopping</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cart Summary -->
+            <aside class="cart-summary">
+                <div class="summary-card">
+                    <h3>Order Total</h3>
+                    
+                    <div class="summary-row">
+                        <span>Subtotal:</span>
+                        <span id="subtotal">₹0</span>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Tax (18%):</span>
+                        <span id="tax">₹0</span>
+                    </div>
+
+                    <div class="summary-row discount" id="discountRow" style="display: none;">
+                        <span>Discount:</span>
+                        <span id="discount" class="discount-value">-₹0</span>
+                    </div>
+
+                    <hr>
+
+                    <div class="summary-row total">
+                        <span>Total Amount:</span>
+                        <span id="totalAmount">₹0</span>
+                    </div>
+
+                    <!-- Promo Code -->
+                    <div class="promo-section">
+                        <h4>Apply Promo Code</h4>
+                        <div class="promo-input">
+                            <input type="text" id="promoCode" placeholder="Enter promo code">
+                            <button id="applyPromo" class="btn-promo">Apply</button>
+                        </div>
+                        <div id="promoMessage" class="promo-message"></div>
+                    </div>
+
+                    <!-- Checkout Button -->
+                    <button id="checkoutBtn" class="btn-checkout" >
+                        Proceed to Checkout
+                    </button>
+
+                    <a href="./shop.html" class="btn-secondary">
+                        <i class="fas fa-arrow-left"></i> Continue Shopping
+                    </a>
+                </div>
+
+                <!-- Shipping Info -->
+                <div class="info-card">
+                    <h4><i class="fas fa-truck"></i> Free Shipping</h4>
+                    <p>On orders over ₹999</p>
+                </div>
+
+                <div class="info-card">
+                    <h4><i class="fas fa-shield-alt"></i> Secure Checkout</h4>
+                    <p>SSL encrypted payment</p>
+                </div>
+
+                <div class="info-card">
+                    <h4><i class="fas fa-undo-alt"></i> Easy Returns</h4>
+                    <p>30-day return policy</p>
+                </div>
+            </aside>
+        </div>
+    </section>
+
+    <!-- Recommended Products -->
+    <!-- <section id="recommended" class="section-p1">
+        <h2>You Might Also Like</h2>
+        <div class="pro-container" id="recommendedProducts">
+             Will be populated dynamically -->
+        </div>
+    </section> 
+
+    <!-- Footer -->
+    <footer id="footer" class="section-p1">
+        <div class="footer-container">
+            <div class="footer-col">
+                <img src="./logo2-removebg-preview.png" height="100px" alt="Logo">
+                <h3>Contact</h3>
+                <p><strong>Address:</strong> Thrissur, Kerala</p>
+                <p><strong>Phone:</strong> +91 98765 43210</p>
+                <p><strong>Hours:</strong> 10:00 - 18:00, Mon-Sat</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h3>About</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Delivery Information</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>My Account</h3>
+                <ul>
+                    <li><a href="#">Sign In</a></li>
+                    <li><a href="#">View Cart</a></li>
+                    <li><a href="#">Track My Order</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Install App</h4>
+                <p>From App Store or Google Play</p>
+                <div class="app-links">
+                    <img src="./app_store-removebg-preview.png" alt="App Store" height="40px">
+                    <img src="./playstore.svg" alt="Google Play" height="40px">
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2025 FASHION STORE. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <script src="./cart-manager.js"></script>
+    <!-- filepath: cart1.html -->
+<!-- ...existing code... -->
+
+
+
+
+
+<!-- ...existing code... -->
+</body>
+</html>

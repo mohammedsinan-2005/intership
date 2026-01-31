@@ -1,0 +1,36 @@
+#pro-details .single-pro-image{
+    width: 25%;
+    margin-left:50px;
+    align-items: center;
+}
+
+.sub-img-group{
+    display: flex;
+    justify-content: space-between;
+}
+.sub-img-col{
+    flex-basis: 24%;
+}
+#pro-details{
+    display: flex;
+}
+#pro-details .single-product-details{
+    margin-left: 0px;
+}
+#pro-details .single-product-detail .para{
+    color: black;
+    line-height:30px;
+    margin-top: 60px;
+    margin-left: 0px;
+
+}
+.single-product-details span{
+    font-size: 15px;
+    font-weight: 600;
+    margin-top: 10px;
+    
+}
+.single-product-details span1{
+    font-size: 20px;
+    font-weight: 600;
+}

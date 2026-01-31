@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .product{
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Search Products</h1>
+    <input type="text" id="searchInput" placeholder="search products">
+
+    <div id="productlist">
+        <div class="product"><a href="./shirt for men.html">Shirt For Men</a></div>
+        <div class="product"><a href="./t shirt.html">T-shirt for men</a></div>
+        <div class="product"><a href="./jeans.html">Jeans For Men</a></div>
+        <div class="product"><a href="./formalpants.html">Mens Formal Pants</a></div>
+        <div class="product"><a href="./Track Pants.html">Track Pants For Mens</a></div>
+        <div class="product"><a href="./Jackets.html">Jackets For Mens</a></div>
+
+    </div>
+
+    <script>
+    let input = document.querySelector("#searchInput");
+    let products = document.querySelectorAll(".product");
+
+    input.addEventListener("keyup", function () {
+        const filter = input.value.toLowerCase().trim();
+
+        products.forEach((product) => {
+            const text = product.textContent.toLowerCase();
+
+            if (filter !== "" && text.includes(filter)) {
+                product.style.display = "block";
+            } else {
+                product.style.display = "none";
+            }
+        })
+    })
+</script>
+
+</body>
+
+</html>

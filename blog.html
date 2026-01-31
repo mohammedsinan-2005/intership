@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>blog</title>
+    <link rel="stylesheet" href="./index.css">
+    <link rel="stylesheet" href="./footer.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css" />
+     <script src="https://use.fontawesome.com/dfba0bb4d8.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #f8f8f8;
+            color: #222;
+        }
+
+        header {
+            background-color: #111;
+            color: #fff;
+            padding: 20px 50px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2rem;
+            letter-spacing: 2px;
+        }
+
+        .blog-section {
+            padding: 60px 80px;
+        }
+
+        .blog-heading {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .blog-heading h2 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #222;
+        }
+
+        .blog-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+
+        .blog-box {
+            background-color: #fff;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .blog-box:hover {
+            transform: translateY(-5px);
+        }
+
+        .blog-img img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .blog-text {
+            padding: 20px;
+        }
+
+        .blog-text span {
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        .blog-text h3 {
+            margin: 10px 0;
+            font-size: 1.4rem;
+            color: #111;
+        }
+
+        .blog-text p {
+            color: #555;
+            font-size: 1rem;
+            line-height: 1.5;
+            margin-bottom: 15px;
+        }
+
+        .blog-text a {
+            text-decoration: none;
+            color: #0077cc;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        .blog-text a:hover {
+            color: #005fa3;
+        }
+
+       
+    </style>
+</head>
+
+<body>
+<section id="header">
+        <a href="#"><img src="./logo2-removebg-preview.png" class="logo" alt="" height="80px"></a>
+
+       <div>
+            <ul type="none" id="navbar">
+                <a href="./home.html">
+                    <li>Home</li>
+                </a>
+                <a href="./shop.html">
+                    <li>Shop</li>
+                </a>
+                <a href="./blog.html">
+                    <li>Blog</li>
+                </a>
+                <a href="./aboutus.html">
+                    <li>About</li>
+                </a>
+                <a href="./contact.html">
+                    <li>Contact</li>
+                </a>
+                <a href="./cart.html">
+                    <li><i class="fa-solid fa-cart-shopping"></i></li>
+                </a>
+            </ul>
+        </div>
+        
+    
+    </section>
+    <header>
+        <h1>FASHION STORE Men's Wear Blog</h1>
+    </header>
+
+    <section class="blog-section">
+        <div class="blog-heading">
+            <h2>Latest Trends & Styling Tips</h2>
+        </div>
+
+        <div class="blog-container">
+
+            <!-- Blog 1 -->
+            <div class="blog-box">
+                <div class="blog-img">
+                    <img src="https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb" alt="Men’s Street Style">
+                </div>
+                <div class="blog-text">
+                    <span>October 2025 | Street Fashion</span>
+                    <h3>Top 5 Street Style Trends for Men This Season</h3>
+                    <p>Explore the hottest streetwear looks — from oversized jackets to minimal sneakers. Learn how to
+                        mix comfort with bold style.</p>
+                    <a href="#">Read More →</a>
+                </div>
+            </div>
+
+            <!-- Blog 2 -->
+            <div class="blog-box">
+                <div class="blog-img">
+                    <img src="./img44.jpg" alt="Formal Wear">
+                </div>
+                <div class="blog-text">
+                    <span>September 2025 | Formal Fashion</span>
+                    <h3>How to Style a Suit for Any Occasion</h3>
+                    <p>From office meetings to weddings — discover how to wear a suit that fits your personality and
+                        looks sharp every time.</p>
+                    <a href="#">Read More →</a>
+                </div>
+            </div>
+
+            <!-- Blog 3 -->
+            <div class="blog-box">
+                <div class="blog-img">
+                    <img src="./img45.jpg" alt="Casual Outfit">
+                </div>
+                <div class="blog-text">
+                    <span>August 2025 | Casual Vibes</span>
+                    <h3>Weekend Style: Effortless Casual Outfits</h3>
+                    <p>Get inspired by our picks for the best weekend fits — comfy tees, chinos, and sneakers that keep
+                        it classy yet relaxed.</p>
+                    <a href="#">Read More →</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <section id="newsletter" class="form">
+        <div class="newstext">
+            <h4>Sign Up For Newsletters</h4>
+            <p>Get E-mail Updates About Our Latest Shop</p>
+
+        </div>
+
+        <div class="form">
+            <input type="text" placeholder="enter your E-mail">
+            <button class="normal"> Sign Up</button>
+        </div>
+    </section>
+
+   <footer class="footer section-p1">
+  <div class="footer-container">
+
+    <!-- Logo & Contact -->
+    <div class="footer-col">
+      <img class="logo" src="./logo2-removebg-preview.png" alt="Company Logo" height="80">
+      <h4>Contact</h4>
+      <p><strong>Address:</strong> venmmenad,thrissur,kerala, India</p>
+      <p><strong>Phone:</strong> +91 98765 43210</p>
+      <p><strong>Hours:</strong> Mon - Sat: 9:00AM - 8:00PM</p>
+      <div class="social-icons">
+        <h4>Follow Us</h4>
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+
+    <!-- About -->
+    <div class="footer-col">
+      <h4>About</h4>
+      <ul>
+        <li><a href="./aboutus.html">About Us</a></li>
+        <li><a href="#">Delivery Information</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms & Conditions</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <!-- Account -->
+    <div class="footer-col">
+      <h4>My Account</h4>
+      <ul>
+        <li><a href="#">Sign In</a></li>
+        <li><a href="#">View Cart</a></li>
+        <li><a href="#">My Wishlist</a></li>
+        <li><a href="#">Track My Order</a></li>
+        <li><a href="#">Help</a></li>
+      </ul>
+    </div>
+
+    <!-- Install App -->
+    <div class="footer-col">
+      <h4>Install App</h4>
+      <p>From App Store or Google Play</p>
+      <div class="app-links">
+        <img src="./app_store-removebg-preview.png" alt="App Store" height="60px">
+        <img src="./playstore.svg" alt="Google Play" height="60px">
+      </div>
+      <p>Secured Payment Gateways</p>
+      <img src="./payment-removebg-preview.png" alt="Payment Methods" height="120px">
+    </div>
+
+  </div>
+
+  <!-- Copyright -->
+  <div class="copyright">
+    <p>© 2025 FASHION STORE. All Rights Reserved. ❤️ Designed by Sinan</p>
+  </div>
+</footer>
+</body>
+
+</html>

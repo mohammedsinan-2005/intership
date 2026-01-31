@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - FASHION STORE</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="./index.css">
+    <link rel="stylesheet" href="./shop-styles.css">
+     <link rel="stylesheet" href="./home-professional.css">
+</head>
+<body>
+    <!-- Header -->
+    <section id="header">
+        <a href="./home.html"><img src="./logo2-removebg-preview.png" alt="Logo" height="80px"></a>
+        <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="Search products...">
+            <div id="productlist"></div>
+        </div>
+        <div>
+            <ul type="none" id="navbar">
+                <a href="./home.html"><li>Home</li></a>
+                <a href="./shop.html"><li>Shop</li></a>
+                <a href="./blog.html"><li>Blog</li></a>
+                <a href="./aboutus.html"><li>About</li></a>
+                <a href="./contact.html"><li>Contact</li></a>
+                <a href="./cart1.html"><li><i class="fa-solid fa-cart-shopping"></i><span id="cartBadge" class="cart-badge">0</span></li></a>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Shop Header -->
+    <section id="shopheader">
+        <h2>Welcome to Our Shop</h2>
+        <p>Discover the Latest Fashion Trends</p>
+    </section>
+
+    <!-- Shop Container -->
+    <section id="shop-container" class="section-p1">
+        <div class="shop-wrapper">
+            <!-- Sidebar Filters -->
+            <aside class="shop-sidebar">
+                <div class="filter-card">
+                    <h3>Filter Products</h3>
+                    
+                    <!-- Category Filter -->
+                    <div class="filter-group">
+                        <h4>Category</h4>
+                        <label><input type="checkbox" value="shirts" class="category-filter"> Shirts</label>
+                        <label><input type="checkbox" value="tshirts" class="category-filter"> T-Shirts</label>
+                        <label><input type="checkbox" value="jeans" class="category-filter"> Jeans</label>
+                        <label><input type="checkbox" value="pants" class="category-filter"> Pants</label>
+                        <label><input type="checkbox" value="jackets" class="category-filter"> Jackets</label>
+                    </div>
+
+                    <!-- Price Filter -->
+                    <div class="filter-group">
+                        <h4>Price Range</h4>
+                        <input type="range" id="priceRange" min="0" max="2000" value="2000" class="price-slider">
+                        <p>₹<span id="priceValue">2000</span></p>
+                    </div>
+
+                    <!-- Rating Filter -->
+                    <div class="filter-group">
+                        <h4>Rating</h4>
+                        <label><input type="radio" name="rating" value="5"> ★★★★★ (5 Star)</label>
+                        <label><input type="radio" name="rating" value="4"> ★★★★ (4+ Star)</label>
+                        <label><input type="radio" name="rating" value="3"> ★★★ (3+ Star)</label>
+                        <label><input type="radio" name="rating" value="all" checked> All Ratings</label>
+                    </div>
+
+                    <!-- Sort -->
+                    <div class="filter-group">
+                        <h4>Sort By</h4>
+                        <select id="sortBy">
+                            <option value="newest">Newest</option>
+                            <option value="price-low">Price: Low to High</option>
+                            <option value="price-high">Price: High to Low</option>
+                            <option value="popular">Most Popular</option>
+                        </select>
+                    </div>
+
+                    <button id="clearFilters" class="btn-filter-clear">Clear All Filters</button>
+                </div>
+
+                <!-- Featured Products -->
+                <div class="featured-card">
+                    <h3>Featured</h3>
+                    <div id="featuredProducts"></div>
+                </div>
+            </aside>
+
+            <!-- Main Shop Content -->
+            <div class="shop-content">
+                <!-- Shop Header Info -->
+                <div class="shop-header-info">
+                    <div>
+                        <h3 id="productsCount">Showing 0 Products</h3>
+                    </div>
+                    <div class="view-options">
+                        <button class="view-btn grid-view active" title="Grid View">
+                            <i class="fas fa-th"></i>
+                        </button>
+                        <button class="view-btn list-view" title="List View">
+                            <i class="fas fa-list"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Products Grid -->
+                <div class="products-grid" id="productsGrid">
+                    <!-- Products will be inserted here -->
+                </div>
+
+                <!-- Empty State -->
+                <div id="emptyState" class="empty-state" style="display: none;">
+                    <i class="fas fa-search"></i>
+                    <h3>No products found</h3>
+                    <p>Try adjusting your filters</p>
+                </div>
+
+                <!-- Pagination -->
+                <div class="pagination" id="pagination">
+                    <!-- Pagination buttons will be inserted here -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Subscribe to Our Newsletter</h2>
+                <p>Get exclusive offers, new arrivals, and fashion tips delivered to your inbox</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+                <p class="newsletter-note">We respect your privacy. Unsubscribe anytime.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-wrapper">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <img src="./logo2-removebg-preview.png" alt="Fashion Store" height="80">
+                    </div>
+                    <h4>About Fashion Store</h4>
+                    <p>Your ultimate destination for premium men's fashion. We offer quality clothing, excellent customer service, and competitive prices.</p>
+                    <div class="social-links">
+                        <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="./shop.html">Shop All Products</a></li>
+                        <li><a href="./aboutus.html">About Us</a></li>
+                        <li><a href="./blog.html">Blog</a></li>
+                        <li><a href="./contact.html">Contact Us</a></li>
+                        <li><a href="#">FAQs</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Delivery Information</a></li>
+                        <li><a href="#">Returns & Exchanges</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Track Order</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> Thrissur, Kerala, India</li>
+                        <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+                        <li><i class="fas fa-envelope"></i> info@fashionstore.com</li>
+                        <li><i class="fas fa-clock"></i> Mon - Sat: 10:00 AM - 6:00 PM</li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Download Our App</h4>
+                    <p>Shop on the go with our mobile app</p>
+                    <div class="app-download">
+                        <a href="#" class="app-btn">
+                            <i class="fab fa-apple"></i>
+                            <span>App Store</span>
+                        </a>
+                        <a href="#" class="app-btn">
+                            <i class="fab fa-google-play"></i>
+                            <span>Google Play</span>
+                        </a>
+                    </div>
+                    <h4 style="margin-top: 20px;">Payment Methods</h4>
+                    <img src="./payment-removebg-preview.png" alt="Payment Methods" height="40">
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 FASHION STORE. All Rights Reserved.</p>
+                <p>Designed with <i class="fas fa-heart"></i> by Sinan</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Product Modal -->
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img id="modalProductImage" src="" alt="">
+                </div>
+                <div class="modal-info">
+                    <h2 id="modalProductName"></h2>
+                    <p id="modalProductCategory" class="category-tag"></p>
+                    <div class="rating">
+                        <span id="modalProductRating"></span>
+                        <span id="modalProductReviews"></span>
+                    </div>
+                    <h3 id="modalProductPrice" class="price"></h3>
+                    <p id="modalProductDesc"></p>
+                    <div class="modal-actions">
+                        <div class="quantity-control">
+                            <button id="decreaseQty">−</button>
+                            <input type="number" id="modalQuantity" value="1" min="1" readonly>
+                            <button id="increaseQty">+</button>
+                        </div>
+                        <button id="modalAddToCart" class="btn-primary">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <script src="./cart-manager.js"></script>
+    <script src="./shop-script.js"></script>
+</body>
+</html>
